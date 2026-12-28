@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "D103"]
+ignore = ["N803", "N806"] # X is the conventional name for a feature matrix
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D103"]
+# Notebook-style files: cells may import, and Markdown table rows are long.
+# Undefined names are still caught because the generated .ipynb is linted without F405.
+"src/experiment.py" = ["E402", "E501", "F403", "F405", "I001"]
+"*.ipynb" = ["E402", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tools"]

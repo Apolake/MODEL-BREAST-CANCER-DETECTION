@@ -1,0 +1,8 @@
+# Extra tools: rebuild the notebook and the PDF report, run the tests and the linter
+-r requirements.txt
+ipykernel
+markdown
+nbclient
+nbformat
+pytest
+ruff

@@ -1,0 +1,1147 @@
+{
+  "audit": {
+    "observations": 569,
+    "features": 30,
+    "missing values": 0,
+    "duplicated feature rows": 0,
+    "duplicated patient ids": 0,
+    "benign / malignant": "357 / 212",
+    "malignant share": "37.3%",
+    "ratio of largest to smallest feature maximum": "142,560",
+    "features with skewness > 1": 22,
+    "benign rows with an IQR outlier": "16.0%",
+    "malignant rows with an IQR outlier": "53.8%",
+    "rows with zero concavity (malignant)": "13 (0)",
+    "feature pairs with |r| > 0.9": "21 of 435"
+  },
+  "iteration_0": {
+    "article-style, scaled": {
+      "accuracy_mean": 0.9655677655677656,
+      "accuracy_std": 0.01804085748996774,
+      "log_loss_mean": 0.09421342388661312,
+      "sn_log_loss": 20.32409117145628,
+      "sn_accuracy": -0.30870671507195335
+    },
+    "article-style, unscaled": {
+      "accuracy_mean": 0.6263736263736261,
+      "accuracy_std": 0.0,
+      "log_loss_mean": 0.6609635355682133,
+      "sn_log_loss": 3.596449919743727,
+      "sn_accuracy": -4.063330732972044
+    }
+  },
+  "iteration_1": {
+    "2": {
+      "accuracy_mean": 0.9655677655677656,
+      "accuracy_std": 0.013046523949553076,
+      "log_loss_mean": 0.09519872280148522,
+      "sn_log_loss": 20.29671789186843,
+      "sn_accuracy": -0.3065657519869627
+    },
+    "5": {
+      "accuracy_mean": 0.9641025641025641,
+      "accuracy_std": 0.015241918773208556,
+      "log_loss_mean": 0.09303020822675517,
+      "sn_log_loss": 20.457976862304186,
+      "sn_accuracy": -0.3205971062879983
+    },
+    "10": {
+      "accuracy_mean": 0.9619047619047619,
+      "accuracy_std": 0.017057847158503513,
+      "log_loss_mean": 0.09400329957504437,
+      "sn_log_loss": 20.315681986425833,
+      "sn_accuracy": -0.34126993521780147
+    },
+    "11": {
+      "accuracy_mean": 0.9604395604395605,
+      "accuracy_std": 0.015978663296702684,
+      "log_loss_mean": 0.09562347736159485,
+      "sn_log_loss": 20.081090405701136,
+      "sn_accuracy": -0.35397820694609067
+    },
+    "12": {
+      "accuracy_mean": 0.9619047619047619,
+      "accuracy_std": 0.017556233774021587,
+      "log_loss_mean": 0.09449829946768795,
+      "sn_log_loss": 20.229049255443854,
+      "sn_accuracy": -0.3414819278925345
+    },
+    "13": {
+      "accuracy_mean": 0.9633699633699634,
+      "accuracy_std": 0.012913618711934164,
+      "log_loss_mean": 0.09448169957473478,
+      "sn_log_loss": 20.241459146951676,
+      "sn_accuracy": -0.3263287505202064
+    },
+    "14": {
+      "accuracy_mean": 0.9633699633699634,
+      "accuracy_std": 0.016956412083746382,
+      "log_loss_mean": 0.09177354033493043,
+      "sn_log_loss": 20.458981842892857,
+      "sn_accuracy": -0.3280046531328948
+    },
+    "15": {
+      "accuracy_mean": 0.9655677655677656,
+      "accuracy_std": 0.01804085748996774,
+      "log_loss_mean": 0.09421342388661312,
+      "sn_log_loss": 20.32409117145628,
+      "sn_accuracy": -0.30870671507195335
+    },
+    "16": {
+      "accuracy_mean": 0.9641025641025641,
+      "accuracy_std": 0.018325481051270187,
+      "log_loss_mean": 0.09299458963608488,
+      "sn_log_loss": 20.339724367981468,
+      "sn_accuracy": -0.321989252655335
+    },
+    "17": {
+      "accuracy_mean": 0.9633699633699634,
+      "accuracy_std": 0.015906524493532914,
+      "log_loss_mean": 0.09336094791124282,
+      "sn_log_loss": 20.301069475897823,
+      "sn_accuracy": -0.32751799543334736
+    },
+    "18": {
+      "accuracy_mean": 0.9633699633699634,
+      "accuracy_std": 0.016439851462485652,
+      "log_loss_mean": 0.09277282965624155,
+      "sn_log_loss": 20.363894451792323,
+      "sn_accuracy": -0.3277177851554646
+    },
+    "19": {
+      "accuracy_mean": 0.9626373626373627,
+      "accuracy_std": 0.014859855028193732,
+      "log_loss_mean": 0.09686476393399762,
+      "sn_log_loss": 19.93772091482102,
+      "sn_accuracy": -0.33366224092949637
+    },
+    "20": {
+      "accuracy_mean": 0.9648351648351648,
+      "accuracy_std": 0.018199531235402792,
+      "log_loss_mean": 0.09556895905669872,
+      "sn_log_loss": 19.978255619872247,
+      "sn_accuracy": -0.31531461039912767
+    }
+  },
+  "iteration_2": {
+    "runs": {
+      "1": {
+        "layers": 1,
+        "neurons": 8,
+        "activation": "sigmoid",
+        "lr": 0.003,
+        "batch_size": 16,
+        "dropout": 0.0,
+        "weight_decay": 0.01,
+        "scaler": "standard",
+        "accuracy_mean": 0.9706959706959707,
+        "accuracy_std": 0.009887202316949848,
+        "log_loss_mean": 0.09173667819581827,
+        "sn_log_loss": 20.380993795186196,
+        "sn_accuracy": -0.2595988133408827
+      },
+      "2": {
+        "layers": 1,
+        "neurons": 8,
+        "activation": "tanh",
+        "lr": 0.01,
+        "batch_size": 32,
+        "dropout": 0.2,
+        "weight_decay": 0.1,
+        "scaler": "robust",
+        "accuracy_mean": 0.967032967032967,
+        "accuracy_std": 0.008306911494708259,
+        "log_loss_mean": 0.09154112280472315,
+        "sn_log_loss": 20.465687995882433,
+        "sn_accuracy": -0.29207180649610776
+      },
+      "3": {
+        "layers": 1,
+        "neurons": 8,
+        "activation": "relu",
+        "lr": 0.03,
+        "batch_size": 64,
+        "dropout": 0.4,
+        "weight_decay": 1.0,
+        "scaler": "power",
+        "accuracy_mean": 0.972893772893773,
+        "accuracy_std": 0.009162740525635081,
+        "log_loss_mean": 0.08843688506942443,
+        "sn_log_loss": 20.985706212349065,
+        "sn_accuracy": -0.23976677420196185
+      },
+      "4": {
+        "layers": 1,
+        "neurons": 15,
+        "activation": "sigmoid",
+        "lr": 0.003,
+        "batch_size": 32,
+        "dropout": 0.2,
+        "weight_decay": 1.0,
+        "scaler": "power",
+        "accuracy_mean": 0.967032967032967,
+        "accuracy_std": 0.00830691149470826,
+        "log_loss_mean": 0.11061120772611938,
+        "sn_log_loss": 19.047446366806646,
+        "sn_accuracy": -0.2920718064961087
+      },
+      "5": {
+        "layers": 1,
+        "neurons": 15,
+        "activation": "tanh",
+        "lr": 0.01,
+        "batch_size": 64,
+        "dropout": 0.4,
+        "weight_decay": 0.01,
+        "scaler": "standard",
+        "accuracy_mean": 0.9677655677655678,
+        "accuracy_std": 0.012085533280039485,
+        "log_loss_mean": 0.09187969233388812,
+        "sn_log_loss": 20.323694276371246,
+        "sn_accuracy": -0.28648779829982324
+      },
+      "6": {
+        "layers": 1,
+        "neurons": 15,
+        "activation": "relu",
+        "lr": 0.03,
+        "batch_size": 16,
+        "dropout": 0.0,
+        "weight_decay": 0.1,
+        "scaler": "robust",
+        "accuracy_mean": 0.9692307692307692,
+        "accuracy_std": 0.018667461847654318,
+        "log_loss_mean": 0.09474994448364968,
+        "sn_log_loss": 19.705058500520735,
+        "sn_accuracy": -0.27598601308478077
+      },
+      "7": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "sigmoid",
+        "lr": 0.01,
+        "batch_size": 16,
+        "dropout": 0.4,
+        "weight_decay": 0.1,
+        "scaler": "power",
+        "accuracy_mean": 0.9692307692307692,
+        "accuracy_std": 0.011144891271145263,
+        "log_loss_mean": 0.0786679649699189,
+        "sn_log_loss": 21.828151370555574,
+        "sn_accuracy": -0.27307436504580673
+      },
+      "8": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.03,
+        "batch_size": 32,
+        "dropout": 0.0,
+        "weight_decay": 1.0,
+        "scaler": "standard",
+        "accuracy_mean": 0.9743589743589745,
+        "accuracy_std": 0.009887202316949829,
+        "log_loss_mean": 0.07896955065469714,
+        "sn_log_loss": 21.77736820037371,
+        "sn_accuracy": -0.2268616042988095
+      },
+      "9": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "relu",
+        "lr": 0.003,
+        "batch_size": 64,
+        "dropout": 0.2,
+        "weight_decay": 0.01,
+        "scaler": "robust",
+        "accuracy_mean": 0.9677655677655678,
+        "accuracy_std": 0.009711154963610276,
+        "log_loss_mean": 0.09233904689574521,
+        "sn_log_loss": 20.343577494880197,
+        "sn_accuracy": -0.2858133167941886
+      },
+      "10": {
+        "layers": 2,
+        "neurons": 8,
+        "activation": "sigmoid",
+        "lr": 0.03,
+        "batch_size": 64,
+        "dropout": 0.2,
+        "weight_decay": 0.1,
+        "scaler": "standard",
+        "accuracy_mean": 0.9684981684981685,
+        "accuracy_std": 0.010060169411364069,
+        "log_loss_mean": 0.10773099796009572,
+        "sn_log_loss": 19.12176147456999,
+        "sn_accuracy": -0.2793512261463694
+      },
+      "11": {
+        "layers": 2,
+        "neurons": 8,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 16,
+        "dropout": 0.4,
+        "weight_decay": 1.0,
+        "scaler": "robust",
+        "accuracy_mean": 0.9706959706959707,
+        "accuracy_std": 0.011500398208182062,
+        "log_loss_mean": 0.11653892235720818,
+        "sn_log_loss": 18.594219801152715,
+        "sn_accuracy": -0.26005139630023655
+      },
+      "12": {
+        "layers": 2,
+        "neurons": 8,
+        "activation": "relu",
+        "lr": 0.01,
+        "batch_size": 32,
+        "dropout": 0.0,
+        "weight_decay": 0.01,
+        "scaler": "power",
+        "accuracy_mean": 0.9655677655677656,
+        "accuracy_std": 0.012367723821343737,
+        "log_loss_mean": 0.11168971161485697,
+        "sn_log_loss": 18.376283189210444,
+        "sn_accuracy": -0.30633170619286226
+      },
+      "13": {
+        "layers": 2,
+        "neurons": 15,
+        "activation": "sigmoid",
+        "lr": 0.01,
+        "batch_size": 64,
+        "dropout": 0.0,
+        "weight_decay": 1.0,
+        "scaler": "robust",
+        "accuracy_mean": 0.9692307692307692,
+        "accuracy_std": 0.00947133634473991,
+        "log_loss_mean": 0.13084465960757186,
+        "sn_log_loss": 17.633771893773776,
+        "sn_accuracy": -0.2726231372616999
+      },
+      "14": {
+        "layers": 2,
+        "neurons": 15,
+        "activation": "tanh",
+        "lr": 0.03,
+        "batch_size": 16,
+        "dropout": 0.2,
+        "weight_decay": 0.01,
+        "scaler": "power",
+        "accuracy_mean": 0.9699633699633701,
+        "accuracy_std": 0.012085533280039466,
+        "log_loss_mean": 0.11508594927054552,
+        "sn_log_loss": 18.288081947470804,
+        "sn_accuracy": -0.26678841886136395
+      },
+      "15": {
+        "layers": 2,
+        "neurons": 15,
+        "activation": "relu",
+        "lr": 0.003,
+        "batch_size": 32,
+        "dropout": 0.4,
+        "weight_decay": 0.1,
+        "scaler": "standard",
+        "accuracy_mean": 0.9765567765567766,
+        "accuracy_std": 0.014898502310700522,
+        "log_loss_mean": 0.08468329399698579,
+        "sn_log_loss": 20.49886876863669,
+        "sn_accuracy": -0.2088775310078889
+      },
+      "16": {
+        "layers": 2,
+        "neurons": 30,
+        "activation": "sigmoid",
+        "lr": 0.03,
+        "batch_size": 32,
+        "dropout": 0.4,
+        "weight_decay": 0.01,
+        "scaler": "robust",
+        "accuracy_mean": 0.96996336996337,
+        "accuracy_std": 0.013437354797481484,
+        "log_loss_mean": 0.09780212215115744,
+        "sn_log_loss": 19.425742457621936,
+        "sn_accuracy": -0.26723967016083283
+      },
+      "17": {
+        "layers": 2,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 64,
+        "dropout": 0.0,
+        "weight_decay": 0.1,
+        "scaler": "power",
+        "accuracy_mean": 0.9655677655677656,
+        "accuracy_std": 0.010883850570022252,
+        "log_loss_mean": 0.0914900308496134,
+        "sn_log_loss": 20.265625207552496,
+        "sn_accuracy": -0.30589438173369937
+      },
+      "18": {
+        "layers": 2,
+        "neurons": 30,
+        "activation": "relu",
+        "lr": 0.01,
+        "batch_size": 16,
+        "dropout": 0.2,
+        "weight_decay": 1.0,
+        "scaler": "standard",
+        "accuracy_mean": 0.9736263736263736,
+        "accuracy_std": 0.01939268014653976,
+        "log_loss_mean": 0.07057980052594306,
+        "sn_log_loss": 22.441920863908944,
+        "sn_accuracy": -0.23707360851080556
+      }
+    },
+    "effects": [
+      {
+        "factor": "layers",
+        "level": 1,
+        "mean": 20.53974269032509
+      },
+      {
+        "factor": "layers",
+        "level": 2,
+        "mean": 19.40514173376642
+      },
+      {
+        "factor": "neurons",
+        "level": 8,
+        "mean": 19.65410874472514
+      },
+      {
+        "factor": "neurons",
+        "level": 15,
+        "mean": 19.24948695892998
+      },
+      {
+        "factor": "neurons",
+        "level": 30,
+        "mean": 21.013730932482144
+      },
+      {
+        "factor": "activation",
+        "level": "sigmoid",
+        "mean": 19.57297789308569
+      },
+      {
+        "factor": "activation",
+        "level": "tanh",
+        "mean": 19.952446238133902
+      },
+      {
+        "factor": "activation",
+        "level": "relu",
+        "mean": 20.391902504917677
+      },
+      {
+        "factor": "lr",
+        "level": 0.003,
+        "mean": 19.85512190570249
+      },
+      {
+        "factor": "lr",
+        "level": 0.01,
+        "mean": 20.178251598283733
+      },
+      {
+        "factor": "lr",
+        "level": 0.03,
+        "mean": 19.88395313215104
+      },
+      {
+        "factor": "batch_size",
+        "level": 16,
+        "mean": 20.206404379799164
+      },
+      {
+        "factor": "batch_size",
+        "level": 32,
+        "mean": 19.931899496421977
+      },
+      {
+        "factor": "batch_size",
+        "level": 64,
+        "mean": 19.779022759916128
+      },
+      {
+        "factor": "dropout",
+        "level": 0.0,
+        "mean": 19.68985013110289
+      },
+      {
+        "factor": "dropout",
+        "level": 0.2,
+        "mean": 19.951412690586505
+      },
+      {
+        "factor": "dropout",
+        "level": 0.4,
+        "mean": 20.27606381444787
+      },
+      {
+        "factor": "weight_decay",
+        "level": 0.01,
+        "mean": 19.523062193456802
+      },
+      {
+        "factor": "weight_decay",
+        "level": 0.1,
+        "mean": 20.314192219619652
+      },
+      {
+        "factor": "weight_decay",
+        "level": 1.0,
+        "mean": 20.080072223060814
+      },
+      {
+        "factor": "scaler",
+        "level": "standard",
+        "mean": 20.757434563174463
+      },
+      {
+        "factor": "scaler",
+        "level": "robust",
+        "mean": 19.361343023971965
+      },
+      {
+        "factor": "scaler",
+        "level": "power",
+        "mean": 19.798549048990836
+      }
+    ],
+    "anova": {
+      "layers": {
+        "df": 1.0,
+        "ss": 5.7929369878072965,
+        "contribution": 0.1959445284769013,
+        "pooled": false,
+        "F": 13.611457938844225,
+        "p": 0.0061357577654698155
+      },
+      "neurons": {
+        "df": 2.0,
+        "ss": 10.249696162392654,
+        "contribution": 0.3466932034300841,
+        "pooled": false,
+        "F": 12.041673204281505,
+        "p": 0.003865817129991762
+      },
+      "activation": {
+        "df": 2.0,
+        "ss": 2.0155111103466714,
+        "contribution": 0.0681741187566965,
+        "pooled": false,
+        "F": 2.3678873740124255,
+        "p": 0.1556891941793658
+      },
+      "lr": {
+        "df": 2.0,
+        "ss": 0.3837112500284755,
+        "contribution": 0.012978929361109962,
+        "pooled": true,
+        "F": NaN,
+        "p": NaN
+      },
+      "batch_size": {
+        "df": 2.0,
+        "ss": 0.5627585531528994,
+        "contribution": 0.019035156014294317,
+        "pooled": true,
+        "F": NaN,
+        "p": NaN
+      },
+      "dropout": {
+        "df": 2.0,
+        "ss": 1.0349196145778974,
+        "contribution": 0.03500587634852214,
+        "pooled": true,
+        "F": NaN,
+        "p": NaN
+      },
+      "weight_decay": {
+        "df": 2.0,
+        "ss": 1.9819181283291862,
+        "contribution": 0.06703784521610674,
+        "pooled": false,
+        "F": 2.3284212566755937,
+        "p": 0.15960939183665124
+      },
+      "scaler": {
+        "df": 2.0,
+        "ss": 6.1193642469135945,
+        "contribution": 0.20698584232205694,
+        "pooled": false,
+        "F": 7.189226227960339,
+        "p": 0.016332014117200182
+      },
+      "error (pooled)": {
+        "df": 8.0,
+        "ss": 3.404741513413036,
+        "contribution": 0.11516446179815434,
+        "pooled": false,
+        "F": NaN,
+        "p": NaN
+      }
+    },
+    "settings": {
+      "layers": 1,
+      "neurons": 30,
+      "activation": "relu",
+      "lr": 0.01,
+      "batch_size": 16,
+      "dropout": 0.4,
+      "weight_decay": 0.1,
+      "scaler": "standard"
+    },
+    "predicted_sn": 23.127234062336004,
+    "settings_by_accuracy": {
+      "layers": 2,
+      "neurons": 30,
+      "activation": "relu",
+      "lr": 0.03,
+      "batch_size": 16,
+      "dropout": 0.4,
+      "weight_decay": 1.0,
+      "scaler": "standard"
+    }
+  },
+  "iteration_3": {
+    "refinement_runs": {
+      "1": {
+        "neurons": 30,
+        "lr": 0.005,
+        "dropout": 0.3,
+        "weight_decay": 0.03,
+        "accuracy_mean": 0.9706959706959707,
+        "accuracy_std": 0.013565129666997093,
+        "log_loss_mean": 0.0837447221830215,
+        "sn_log_loss": 20.879607028167907,
+        "sn_accuracy": -0.2607193200455358
+      },
+      "2": {
+        "neurons": 30,
+        "lr": 0.01,
+        "dropout": 0.4,
+        "weight_decay": 0.1,
+        "accuracy_mean": 0.9721611721611721,
+        "accuracy_std": 0.016544453905694093,
+        "log_loss_mean": 0.08367085954399857,
+        "sn_log_loss": 20.848665657354864,
+        "sn_accuracy": -0.24877331862734525
+      },
+      "3": {
+        "neurons": 30,
+        "lr": 0.02,
+        "dropout": 0.5,
+        "weight_decay": 0.3,
+        "accuracy_mean": 0.9772893772893774,
+        "accuracy_std": 0.01208553328003943,
+        "log_loss_mean": 0.07483395990506911,
+        "sn_log_loss": 21.845880156324267,
+        "sn_accuracy": -0.20139268659263257
+      },
+      "4": {
+        "neurons": 45,
+        "lr": 0.005,
+        "dropout": 0.4,
+        "weight_decay": 0.3,
+        "accuracy_mean": 0.9743589743589743,
+        "accuracy_std": 0.016956412083746358,
+        "log_loss_mean": 0.07762939568693958,
+        "sn_log_loss": 21.516851080599405,
+        "sn_accuracy": -0.22936879952668998
+      },
+      "5": {
+        "neurons": 45,
+        "lr": 0.01,
+        "dropout": 0.5,
+        "weight_decay": 0.03,
+        "accuracy_mean": 0.9706959706959707,
+        "accuracy_std": 0.01291361871193408,
+        "log_loss_mean": 0.09064145462691459,
+        "sn_log_loss": 20.192205840511505,
+        "sn_accuracy": -0.2604933612555458
+      },
+      "6": {
+        "neurons": 45,
+        "lr": 0.02,
+        "dropout": 0.3,
+        "weight_decay": 0.1,
+        "accuracy_mean": 0.972893772893773,
+        "accuracy_std": 0.012367723821343685,
+        "log_loss_mean": 0.08817682971444599,
+        "sn_log_loss": 20.23283130435576,
+        "sn_accuracy": -0.2406453123324101
+      },
+      "7": {
+        "neurons": 60,
+        "lr": 0.005,
+        "dropout": 0.5,
+        "weight_decay": 0.1,
+        "accuracy_mean": 0.9721611721611721,
+        "accuracy_std": 0.011649437663501317,
+        "log_loss_mean": 0.0808843551526896,
+        "sn_log_loss": 21.380039792583425,
+        "sn_accuracy": -0.24697865496354957
+      },
+      "8": {
+        "neurons": 60,
+        "lr": 0.01,
+        "dropout": 0.3,
+        "weight_decay": 0.3,
+        "accuracy_mean": 0.9750915750915752,
+        "accuracy_std": 0.015241918773208522,
+        "log_loss_mean": 0.07294064217595359,
+        "sn_log_loss": 21.965954740421758,
+        "sn_accuracy": -0.22207422665081955
+      },
+      "9": {
+        "neurons": 60,
+        "lr": 0.02,
+        "dropout": 0.4,
+        "weight_decay": 0.03,
+        "accuracy_mean": 0.9772893772893774,
+        "accuracy_std": 0.014064625789498561,
+        "log_loss_mean": 0.09155795503996159,
+        "sn_log_loss": 19.785202062227466,
+        "sn_accuracy": -0.20206969225359456
+      }
+    },
+    "refined_settings": {
+      "neurons": 30,
+      "lr": 0.005,
+      "dropout": 0.5,
+      "weight_decay": 0.3
+    },
+    "refinement_accepted": true,
+    "confirmation": {
+      "Article-style ANN": {
+        "accuracy_mean": 0.9652014652014651,
+        "accuracy_std": 0.018291648684064493,
+        "log_loss_mean": 0.1028458031093884,
+        "sn_log_loss": 18.757749335926825,
+        "sn_accuracy": -0.3122894982820693
+      },
+      "Taguchi L18": {
+        "accuracy_mean": 0.9733333333333334,
+        "accuracy_std": 0.020063635943922267,
+        "log_loss_mean": 0.0981140449917519,
+        "sn_log_loss": 18.164359160952245,
+        "sn_accuracy": -0.2403696113872395
+      },
+      "Taguchi L18 + L9": {
+        "accuracy_mean": 0.9736263736263737,
+        "accuracy_std": 0.020725423244971918,
+        "log_loss_mean": 0.08376279886029604,
+        "sn_log_loss": 20.050812213770048,
+        "sn_accuracy": -0.23809049794606357
+      }
+    },
+    "ensembles": {
+      "Article-style ANN": {
+        "accuracy": 0.9677655677655679,
+        "recall": 0.9352941176470589,
+        "log_loss": 0.09558455323871881,
+        "roc_auc": 0.9917784657722738,
+        "accuracy_std": 0.017848587090165766
+      },
+      "Taguchi L18": {
+        "accuracy": 0.9780219780219781,
+        "recall": 0.9607843137254902,
+        "log_loss": 0.07958167059970409,
+        "roc_auc": 0.9944272445820433,
+        "accuracy_std": 0.017621620345874136
+      },
+      "Taguchi L18 + L9": {
+        "accuracy": 0.9765567765567766,
+        "recall": 0.9549019607843138,
+        "log_loss": 0.07803172315221323,
+        "roc_auc": 0.9944960440316478,
+        "accuracy_std": 0.018973005251245307
+      }
+    },
+    "sn_gains": {
+      "L18 predicted": 2.803142890879723,
+      "L18 confirmed": -0.59339017497458,
+      "L18 + L9 confirmed": 1.293062877843223
+    },
+    "loss_concentration": {
+      "Article-style ANN": {
+        "median_fold_log_loss": 0.10064859999804307,
+        "worst_fold_log_loss": 0.2649106648641203,
+        "loss_share_of_5_patients": 0.4308153948994665,
+        "malignant_among_them": 5.0
+      },
+      "Taguchi L18": {
+        "median_fold_log_loss": 0.06732296239542589,
+        "worst_fold_log_loss": 0.32268996900167896,
+        "loss_share_of_5_patients": 0.5473879302013848,
+        "malignant_among_them": 5.0
+      },
+      "Taguchi L18 + L9": {
+        "median_fold_log_loss": 0.06418677290107347,
+        "worst_fold_log_loss": 0.2073815004165523,
+        "loss_share_of_5_patients": 0.4681657378665916,
+        "malignant_among_them": 5.0
+      }
+    },
+    "final_minus_article": {
+      "accuracy": {
+        "difference": 0.008791208791208796,
+        "p_value": 0.3351493063445236
+      },
+      "log_loss": {
+        "difference": -0.017552830086505582,
+        "p_value": 0.18915569463644905
+      }
+    },
+    "final_config": {
+      "hidden": [
+        30
+      ],
+      "activation": "relu",
+      "scaler": "standard",
+      "optimizer": "adamw",
+      "lr": 0.005,
+      "batch_size": 16,
+      "dropout": 0.5,
+      "weight_decay": 0.3,
+      "max_epochs": 200,
+      "patience": 20
+    }
+  },
+  "thresholds": {
+    "1": {
+      "threshold": 0.49,
+      "accuracy": 0.9772893772893773,
+      "precision": 0.9818913480885312,
+      "recall": 0.9568627450980393,
+      "specificity": 0.9894736842105263
+    },
+    "5": {
+      "threshold": 0.22,
+      "accuracy": 0.9677655677655678,
+      "precision": 0.9379699248120301,
+      "recall": 0.9784313725490196,
+      "specificity": 0.9614035087719298
+    },
+    "10": {
+      "threshold": 0.22,
+      "accuracy": 0.9677655677655678,
+      "precision": 0.9379699248120301,
+      "recall": 0.9784313725490196,
+      "specificity": 0.9614035087719298
+    },
+    "20": {
+      "threshold": 0.15,
+      "accuracy": 0.9582417582417583,
+      "precision": 0.9140767824497258,
+      "recall": 0.9803921568627451,
+      "specificity": 0.9450292397660819
+    }
+  },
+  "test": {
+    "metrics": {
+      "Taguchi ANN (threshold 0.50)": {
+        "accuracy": 0.9824561403508771,
+        "precision": 1.0,
+        "recall": 0.9523809523809523,
+        "specificity": 1.0,
+        "f1": 0.975609756097561,
+        "roc_auc": 0.9970238095238095,
+        "pr_auc": 0.9957983193277311,
+        "tn": 72.0,
+        "fp": 0.0,
+        "fn": 2.0,
+        "tp": 40.0
+      },
+      "Taguchi ANN (threshold 0.22)": {
+        "accuracy": 0.9912280701754386,
+        "precision": 1.0,
+        "recall": 0.9761904761904762,
+        "specificity": 1.0,
+        "f1": 0.9879518072289156,
+        "roc_auc": 0.9970238095238095,
+        "pr_auc": 0.9957983193277311,
+        "tn": 72.0,
+        "fp": 0.0,
+        "fn": 1.0,
+        "tp": 41.0
+      },
+      "Article-style ANN": {
+        "accuracy": 0.9824561403508771,
+        "precision": 1.0,
+        "recall": 0.9523809523809523,
+        "specificity": 1.0,
+        "f1": 0.975609756097561,
+        "roc_auc": 0.9970238095238095,
+        "pr_auc": 0.9957983193277311,
+        "tn": 72.0,
+        "fp": 0.0,
+        "fn": 2.0,
+        "tp": 40.0
+      },
+      "Logistic regression": {
+        "accuracy": 0.9649122807017544,
+        "precision": 0.975,
+        "recall": 0.9285714285714286,
+        "specificity": 0.9861111111111112,
+        "f1": 0.9512195121951219,
+        "roc_auc": 0.996031746031746,
+        "pr_auc": 0.994273631904294,
+        "tn": 71.0,
+        "fp": 1.0,
+        "fn": 3.0,
+        "tp": 39.0
+      },
+      "SVM (RBF)": {
+        "accuracy": 0.9736842105263158,
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "specificity": 1.0,
+        "f1": 0.9629629629629629,
+        "roc_auc": 0.9927248677248677,
+        "pr_auc": 0.990653046140851,
+        "tn": 72.0,
+        "fp": 0.0,
+        "fn": 3.0,
+        "tp": 39.0
+      },
+      "Random forest": {
+        "accuracy": 0.9736842105263158,
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "specificity": 1.0,
+        "f1": 0.9629629629629629,
+        "roc_auc": 0.9937169312169312,
+        "pr_auc": 0.9904535357158589,
+        "tn": 72.0,
+        "fp": 0.0,
+        "fn": 3.0,
+        "tp": 39.0
+      }
+    },
+    "intervals_threshold_0.5": {
+      "accuracy": [
+        0.9382819735400812,
+        0.9951755812189312
+      ],
+      "recall": [
+        0.8421014760304115,
+        0.9868424750910945
+      ],
+      "precision": [
+        0.9123783988027133,
+        1.0
+      ],
+      "roc_auc": [
+        0.9890790343915343,
+        1.0
+      ]
+    },
+    "cost_threshold": 0.22,
+    "misclassified": {
+      "73": {
+        "true_class": "malignant",
+        "p_malignant": 0.03715211225745592,
+        "area_worst": -0.13423155046107776,
+        "concave_points_worst": 0.3412324971342198,
+        "texture_mean": -0.8454872352882739
+      },
+      "205": {
+        "true_class": "malignant",
+        "p_malignant": 0.4889083509257729,
+        "area_worst": 0.16988309097420978,
+        "concave_points_worst": 0.14525336628554453,
+        "texture_mean": -0.6380595993195431
+      }
+    }
+  },
+  "nested_cv": {
+    "metrics": {
+      "Taguchi ANN": {
+        "accuracy_mean": 0.9789318428815401,
+        "accuracy_std": 0.013285408366295388,
+        "precision_mean": 0.9906976744186047,
+        "precision_std": 0.012737733895468997,
+        "recall_mean": 0.9529346622369879,
+        "recall_std": 0.04403299081300342,
+        "f1_mean": 0.9708301599176392,
+        "f1_std": 0.01903640114698746,
+        "roc_auc_mean": 0.9959700494092895,
+        "roc_auc_std": 0.005973144404467856,
+        "fp": 2,
+        "fn": 10
+      },
+      "Article-style ANN": {
+        "accuracy_mean": 0.9684055270920664,
+        "accuracy_std": 0.01816554470210063,
+        "precision_mean": 0.9775757575757575,
+        "precision_std": 0.03160825408583102,
+        "recall_mean": 0.9388704318936878,
+        "recall_std": 0.06337571537717492,
+        "f1_mean": 0.956190061716075,
+        "f1_std": 0.026392813313108665,
+        "roc_auc_mean": 0.9950522904871086,
+        "roc_auc_std": 0.005872906916576582,
+        "fp": 5,
+        "fn": 13
+      },
+      "Logistic regression": {
+        "accuracy_mean": 0.9736686849868033,
+        "accuracy_std": 0.01858979957686633,
+        "precision_mean": 0.9905869324473976,
+        "precision_std": 0.012890860162594478,
+        "recall_mean": 0.9389811738648948,
+        "recall_std": 0.05624503933605251,
+        "f1_mean": 0.9631785967399008,
+        "f1_std": 0.02681027463407301,
+        "roc_auc_mean": 0.9959694211782322,
+        "roc_auc_std": 0.006122773988323893,
+        "fp": 2,
+        "fn": 13
+      },
+      "SVM (RBF)": {
+        "accuracy_mean": 0.9771619313771154,
+        "accuracy_std": 0.015922328297503032,
+        "precision_mean": 0.9815010570824525,
+        "precision_std": 0.019427035887409162,
+        "recall_mean": 0.9573643410852712,
+        "recall_std": 0.04877049254452889,
+        "f1_mean": 0.9685096060388323,
+        "f1_std": 0.022783137563835727,
+        "roc_auc_mean": 0.9951159367921569,
+        "roc_auc_std": 0.0061007976578850084,
+        "fp": 4,
+        "fn": 9
+      },
+      "Random forest": {
+        "accuracy_mean": 0.956078248719143,
+        "accuracy_std": 0.017505553557296338,
+        "precision_mean": 0.9505036855036856,
+        "precision_std": 0.04307595079858547,
+        "recall_mean": 0.93421926910299,
+        "recall_std": 0.06247039894600493,
+        "f1_mean": 0.9402579198205775,
+        "f1_std": 0.025233887664597856,
+        "roc_auc_mean": 0.9893819527847534,
+        "roc_auc_std": 0.007955840079220343,
+        "fp": 11,
+        "fn": 14
+      }
+    },
+    "pooled_accuracy": {
+      "Article-style ANN": 0.968365553602812,
+      "Logistic regression": 0.9736379613356766,
+      "Random forest": 0.9560632688927944,
+      "SVM (RBF)": 0.9771528998242531,
+      "Taguchi ANN": 0.9789103690685413
+    },
+    "pooled_accuracy_ci": {
+      "Article-style ANN": [
+        0.950551817076798,
+        0.9798975974912124
+      ],
+      "Logistic regression": [
+        0.9569632030238187,
+        0.9839603137719741
+      ],
+      "Random forest": [
+        0.9359448355090302,
+        0.9700650071941544
+      ],
+      "SVM (RBF)": [
+        0.9613059870380685,
+        0.9866002645762462
+      ],
+      "Taguchi ANN": [
+        0.9635021723318199,
+        0.9878954466917554
+      ]
+    },
+    "mcnemar_vs_taguchi_ann": {
+      "Article-style ANN": {
+        "only ANN correct": 7.0,
+        "only rival correct": 1.0,
+        "p_value": 0.0703125
+      },
+      "Logistic regression": {
+        "only ANN correct": 4.0,
+        "only rival correct": 1.0,
+        "p_value": 0.375
+      },
+      "Random forest": {
+        "only ANN correct": 19.0,
+        "only rival correct": 6.0,
+        "p_value": 0.01463329792022705
+      },
+      "SVM (RBF)": {
+        "only ANN correct": 4.0,
+        "only rival correct": 3.0,
+        "p_value": 1.0
+      }
+    },
+    "selected_levels": {
+      "0": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 32,
+        "dropout": 0.4,
+        "weight_decay": 1.0,
+        "scaler": "standard"
+      },
+      "1": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.03,
+        "batch_size": 16,
+        "dropout": 0.2,
+        "weight_decay": 1.0,
+        "scaler": "standard"
+      },
+      "2": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 64,
+        "dropout": 0.4,
+        "weight_decay": 0.1,
+        "scaler": "standard"
+      },
+      "3": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 16,
+        "dropout": 0.2,
+        "weight_decay": 1.0,
+        "scaler": "standard"
+      },
+      "4": {
+        "layers": 1,
+        "neurons": 30,
+        "activation": "tanh",
+        "lr": 0.003,
+        "batch_size": 64,
+        "dropout": 0.4,
+        "weight_decay": 1.0,
+        "scaler": "standard"
+      }
+    },
+    "wrong_for_every_model": 5
+  },
+  "runtime_minutes": 13.2,
+  "versions": {
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5"
+  }
+}

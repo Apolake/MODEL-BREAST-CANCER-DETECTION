@@ -1,0 +1,7 @@
+# Needed to run the notebook or src/experiment.py (all preinstalled in Google Colab)
+matplotlib>=3.7
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.11
+torch>=2.6
